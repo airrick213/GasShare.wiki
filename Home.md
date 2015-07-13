@@ -12,9 +12,10 @@ The user will use this app before, after, or when planning a shared ride. After 
 -Google Maps API  
 -CoreLocation API  
 -Google Geocoding API  
+-Google Directions API  
 -MBProgressHUD API  
 -SwiftyJSON API  
--Alamofire API
+-Alamofire API  
 -Venmo API
 
 # Screens
